@@ -1,16 +1,10 @@
 ## 📜 Termo de Abertura de Projeto (TAP) - Diário de Viagem
 
-O conteúdo a seguir foi extraído do documento "Termo de Abertura - Diário de Viagem.docx".
-
----
 
 ## 🧭 Diário de Viagem
 
-
-
 O documento é um *Termo de Abertura de Projeto* (TAP) para o projeto "Diário de Viagem".
 
----
 
 ## 🗓️ Controle de Versões
 
