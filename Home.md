@@ -130,6 +130,8 @@ O projeto foi criado de acordo com as documentações. Uma restrição notada é
 
 ---
 
+# Riscos e Consequências
+
 | Risco | Consequência |
 | :--- | :--- |
 | **Desistência de Membro** | Vai ocasionar em um drástico acúmulo de funções para realizar. |
